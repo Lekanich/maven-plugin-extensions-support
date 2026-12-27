@@ -1,0 +1,51 @@
+name: Bug report
+description: Something does not work
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This issue is public.** Remove passwords, tokens, `settings.xml` logins and internal company addresses.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What happened?
+      description: Tell what you did, what you expected, and what you saw. You can add screenshots.
+    validations:
+      required: true
+  - type: textarea
+    id: pom
+    attributes:
+      label: A small pom.xml that shows the problem
+      render: xml
+  - type: input
+    id: plugin-version
+    attributes:
+      label: Plugin version
+      description: Settings | Plugins | Installed
+      placeholder: 2025.1.9
+    validations:
+      required: true
+  - type: input
+    id: ide-version
+    attributes:
+      label: IDE and version
+      description: Help | About (on macOS, the application menu)
+      placeholder: IntelliJ IDEA 2025.1.7
+    validations:
+      required: true
+  - type: dropdown
+    id: repository
+    attributes:
+      label: Where do your dependencies come from?
+      options:
+        - Maven Central
+        - Company repository (Nexus, Artifactory or other)
+        - Both
+        - Not related to this problem
+  - type: textarea
+    id: log
+    attributes:
+      label: Errors from the IDE log
+      description: Help | Show Log. Copy only the lines about this problem, and check them for private data.
+      render: text

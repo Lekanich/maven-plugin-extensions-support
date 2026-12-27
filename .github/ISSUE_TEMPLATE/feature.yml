@@ -1,0 +1,17 @@
+name: Feature idea
+description: Suggest a feature or support for another Maven plugin
+labels: [enhancement]
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: What do you want to do?
+      description: Tell the problem first. An example from a pom.xml helps. This issue is public, so remove private data.
+    validations:
+      required: true
+  - type: input
+    id: maven-plugin
+    attributes:
+      label: Maven plugin
+      description: If the idea is about a Maven plugin, add its groupId and artifactId.
+      placeholder: org.codehaus.mojo:flatten-maven-plugin
