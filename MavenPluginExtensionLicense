@@ -54,7 +54,7 @@ JetBrains or its resellers process the payments for the Plugin. Prices, taxes, r
 
 5. JetBrains is not a party
 
-The Developer, not JetBrains, is the licensor of the Plugin. JetBrains is not a party to this Agreement. JetBrains and its resellers are not responsible for the Plugin or liable to You, or to customers of resellers, in any way under this Agreement.
+The Developer, not JetBrains, is the licensor of the Plugin. JetBrains is not a party to this Agreement. JetBrains and its resellers are not responsible for the Plugin or liable to You, or to customers of resellers, in any way under or in connection with this Agreement or the Plugin.
 
 
 6. Ownership and third-party software
@@ -75,7 +75,7 @@ The Developer can provide support and updates but is not obligated to do so, exc
 
 8.2 The Developer may end this Agreement if You materially break it and do not correct this within 30 days after a written notice. If the breach cannot be corrected, the Developer may end this Agreement immediately.
 
-8.3 When this Agreement ends, You must stop using the Plugin and delete Your copies of it. Sections 5, 6, 9, 10 and 11 stay in effect.
+8.3 When this Agreement ends, You must stop using the Plugin and delete Your copies of it. Sections 5, 6, 9, 10, 11 and 13 stay in effect.
 
 
 9. Disclaimer of warranty
@@ -85,25 +85,29 @@ TO THE MAXIMUM EXTENT PERMITTED BY LAW, THE PLUGIN IS PROVIDED "AS IS" AND "AS A
 
 10. Limitation of liability
 
-10.1 TO THE MAXIMUM EXTENT PERMITTED BY LAW, THE DEVELOPER IS NOT LIABLE FOR INDIRECT, INCIDENTAL, SPECIAL OR CONSEQUENTIAL DAMAGES, OR FOR LOST PROFITS, LOST DATA OR BUSINESS INTERRUPTION.
+10.1 TO THE MAXIMUM EXTENT PERMITTED BY LAW, THE DEVELOPER IS NOT LIABLE FOR INDIRECT, INCIDENTAL, SPECIAL OR CONSEQUENTIAL DAMAGES, OR FOR LOST PROFITS, LOST DATA OR BUSINESS INTERRUPTION, WHATEVER THE LEGAL BASIS OF THE CLAIM.
 
-10.2 TO THE MAXIMUM EXTENT PERMITTED BY LAW, THE DEVELOPER'S TOTAL LIABILITY UNDER THIS AGREEMENT DOES NOT EXCEED THE FEES THAT YOU PAID FOR THE PLUGIN THROUGH JETBRAINS MARKETPLACE IN THE THREE MONTHS BEFORE THE CLAIM.
+10.2 TO THE MAXIMUM EXTENT PERMITTED BY LAW, THE DEVELOPER'S TOTAL LIABILITY ARISING OUT OF OR RELATED TO THIS AGREEMENT OR THE PLUGIN DOES NOT EXCEED THE FEES THAT YOU PAID FOR THE PLUGIN THROUGH JETBRAINS MARKETPLACE IN THE 12 MONTHS BEFORE THE EVENT THAT CAUSED THE CLAIM.
 
-10.3 Nothing in this Agreement excludes or limits liability that the law does not allow to be excluded or limited.
+10.3 Nothing in this Agreement excludes or limits liability or rights, including the mandatory rights of consumers, that the law does not allow to be excluded or limited.
 
 
 11. Governing law and disputes
 
-The laws of Ukraine govern this Agreement, and the courts of Kyiv, Ukraine, have jurisdiction over disputes. If You are a consumer, You also keep the protection of the mandatory laws of the country where You live, including any right to bring a claim in the courts of that country.
+11.1 The laws of Ukraine govern this Agreement. The United Nations Convention on Contracts for the International Sale of Goods does not apply.
+
+11.2 If You are not a consumer, the competent courts of Kyiv, Ukraine, have exclusive jurisdiction over disputes that arise out of or relate to this Agreement.
+
+11.3 If You are a consumer, You keep the protection of the mandatory laws of the country where You live, including the rules on which courts have jurisdiction.
 
 
 12. Versions of this Agreement
 
-12.1 Version 2.0 applies to licenses, trials and renewals that start on or after the effective date, and to use of the Free Features in Plugin versions released on or after that date.
+12.1 Version 2.0 applies to licenses, trials and renewals that start on or after the effective date, and to use of the Free Features in Plugin versions released on or after that date by users who have no Subscription under Version 1.0.
 
-12.2 A Subscription that started before the effective date stays under Version 1.0 until its next renewal, unless You choose to accept Version 2.0 earlier. Version 1.0 is available at https://github.com/Lekanich/maven-plugin-extensions-support/blob/d0a86a5/MavenPluginExtensionLicense.
+12.2 If Your Subscription started before the effective date, Version 1.0 covers all Your use of the Plugin until the next renewal, unless You choose to accept Version 2.0 earlier. Version 1.0 is available at https://github.com/Lekanich/maven-plugin-extensions-support/blob/d0a86a5/MavenPluginExtensionLicense.
 
-12.3 The Developer may publish a new version of this Agreement. A new version does not reduce Your rights during a Subscription Period that You already paid for.
+12.3 The Developer may publish a new version of this Agreement. For a Subscription, the new version applies from the next renewal after it is published. A new version does not reduce Your rights during a Subscription Period that You already paid for.
 
 
 13. General
